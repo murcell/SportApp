@@ -1,0 +1,306 @@
+@page
+@model IndexModel
+@{
+    ViewData["Title"] = "Akkoy Spor Kulübü";
+}
+
+<!-- ═══════════════════════════════════════════════════════════════
+     #hero  –  Swiper.js tam ekran slider
+════════════════════════════════════════════════════════════════ -->
+<section id="hero">
+    <div class="swiper hero-swiper">
+        <div class="swiper-wrapper">
+
+            <!-- Slide 1 -->
+            <div class="swiper-slide">
+                <div class="slide-bg" style="background-image:url('/images/slider/slide1.jpeg');"></div>
+                <div class="slide-overlay">
+                    <h2>Akkoy Spor Kulübü</h2>
+                    <p>1969'dan beri sporda güç, kardeşlik ve şampiyonluk</p>
+                    <a href="#haberler" class="btn-slide">
+                        <i class="fa fa-newspaper"></i>Haberler
+                    </a>
+                </div>
+            </div>
+
+            <!-- Slide 2 -->
+            <div class="swiper-slide">
+                <div class="slide-bg" style="background-color:#2471A3;"></div>
+                <div class="slide-overlay">
+                    <h2>Anılarımız, Zaferlerimiz</h2>
+                    <p>Sahalarda yazılan tarihin fotoğrafları</p>
+                    <a href="#galeri" class="btn-slide">
+                        <i class="fa fa-images"></i>Galeri
+                    </a>
+                </div>
+            </div>
+
+            <!-- Slide 3 -->
+            <div class="swiper-slide">
+                <div class="slide-bg" style="background-color:#1A5276;"></div>
+                <div class="slide-overlay">
+                    <h2>Kulübümüz Hakkında</h2>
+                    <p>Akkoy'un gururla taşıdığı renkler</p>
+                    <a href="#hakkimizda" class="btn-slide">
+                        <i class="fa fa-info-circle"></i>Hakkımızda
+                    </a>
+                </div>
+            </div>
+        </div>
+
+        <div class="swiper-pagination"></div>
+        <div class="swiper-button-prev"></div>
+        <div class="swiper-button-next"></div>
+    </div>
+</section>
+
+<!-- ═══════════════════════════════════════════════════════════════
+     #hakkimizda  –  İki kolonlu tanıtım
+════════════════════════════════════════════════════════════════ -->
+<section id="hakkimizda">
+    <div class="container">
+        <h2 class="section-title">Hakkımızda</h2>
+        <div class="row align-items-center gy-4">
+            <!-- Sol: Metin -->
+            <div class="col-lg-6">
+                <p class="lead fw-semibold mb-3" style="color:var(--primary-dark);">
+                    Akkoy Spor Kulübü – Yalova, 1969
+                </p>
+                <p>
+                    Akkoy Spor Kulübü, 1969 yılında Yalova'nın Akkoy beldesinde bir avuç
+                    sporsever tarafından kurulmuştur. Kuruluşundan bu yana bölgenin
+                    spor kültürüne önemli katkılar sağlayan kulübümüz; futbol başta olmak
+                    üzere birçok branşta yetenekli sporcular yetiştirmiştir.
+                </p>
+                <p>
+                    Yıllar içinde il ve bölge düzeyinde elde ettiğimiz başarılar,
+                    Akkoy halkının bizlere duyduğu güven ve desteğin en büyük kanıtıdır.
+                    Gençlere sporu sevdirmek, sağlıklı bir toplum oluşturmak ve
+                    Akkoy'u en iyi şekilde temsil etmek temel hedeflerimiz arasındadır.
+                </p>
+
+                <div class="row mt-4 text-center g-3">
+                    <div class="col-4">
+                        <div class="p-3 rounded-3" style="background:var(--bg-alt);">
+                            <div class="fw-bold fs-2" style="color:var(--primary);">1969</div>
+                            <div class="small text-muted">Kuruluş Yılı</div>
+                        </div>
+                    </div>
+                    <div class="col-4">
+                        <div class="p-3 rounded-3" style="background:var(--bg-alt);">
+                            <div class="fw-bold fs-2" style="color:var(--primary);">55+</div>
+                            <div class="small text-muted">Yıllık Deneyim</div>
+                        </div>
+                    </div>
+                    <div class="col-4">
+                        <div class="p-3 rounded-3" style="background:var(--bg-alt);">
+                            <div class="fw-bold fs-2" style="color:var(--primary-dark);">Yalova</div>
+                            <div class="small text-muted">Şehir</div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+
+            <!-- Sağ: Görsel -->
+            <div class="col-lg-6 text-center">
+                <div class="about-img-wrap">
+                    <img src="/images/hakkimizda-takim.jpeg"
+                         alt="Akkoy Spor Tarihi Takım Fotoğrafı"
+                         class="about-img shadow"
+                         onerror="this.src='https://placehold.co/600x420/1565C0/FFFFFF?text=Akkoy+Spor'" />
+                    <div class="about-img-caption">Akkoy Spor – Kuruluş Yılları</div>
+                </div>
+            </div>
+        </div>
+    </div>
+</section>
+
+<!-- ═══════════════════════════════════════════════════════════════
+     #tarihce  –  CSS Timeline
+════════════════════════════════════════════════════════════════ -->
+<section id="tarihce">
+    <div class="container">
+        <h2 class="section-title">Tarihçe</h2>
+
+        <ul class="timeline">
+
+            <!-- 1969 – Sol -->
+            <li class="timeline-item">
+                <div class="timeline-dot"></div>
+                <div class="timeline-year">1969</div>
+                <div class="timeline-card">
+                    <h5>Kuruluş</h5>
+                    <p>Akkoy Spor Kulübü, Yalova'nın Akkoy beldesinde sporsever gençlerin
+                       öncülüğünde resmi olarak kuruldu.</p>
+                </div>
+            </li>
+
+            <!-- 1975 – Sağ -->
+            <li class="timeline-item right">
+                <div class="timeline-dot"></div>
+                <div class="timeline-year">1975</div>
+                <div class="timeline-card">
+                    <h5>İlk İl Şampiyonluğu</h5>
+                    <p>Yalova İl Amatör Ligi'nde tarihi ilk şampiyonluk kupası
+                       Akkoy'a getirildi.</p>
+                </div>
+            </li>
+
+            <!-- 1985 – Sol -->
+            <li class="timeline-item">
+                <div class="timeline-dot"></div>
+                <div class="timeline-year">1985</div>
+                <div class="timeline-card">
+                    <h5>Tesis Açılışı</h5>
+                    <p>Kulübün kendi tesisi ve soyunma odaları hizmete alınarak
+                       altyapı yatırımlarında önemli bir adım atıldı.</p>
+                </div>
+            </li>
+
+            <!-- 1998 – Sağ -->
+            <li class="timeline-item right">
+                <div class="timeline-dot"></div>
+                <div class="timeline-year">1998</div>
+                <div class="timeline-card">
+                    <h5>Bölge Turnuvası</h5>
+                    <p>Marmara Bölgesi Amatör Futbol Turnuvası'nda ikinciliğe ulaşarak
+                       bölge çapında tanınırlık kazanıldı.</p>
+                </div>
+            </li>
+
+            <!-- 2010 – Sol -->
+            <li class="timeline-item">
+                <div class="timeline-dot"></div>
+                <div class="timeline-year">2010</div>
+                <div class="timeline-card">
+                    <h5>Altyapı Yatırımı</h5>
+                    <p>Genç yeteneklerin yetiştirilmesi için düzenli altyapı takımları
+                       kuruldu; U13, U15 ve U17 kategorilerinde faaliyet başlatıldı.</p>
+                </div>
+            </li>
+
+            <!-- 2018 – Sağ -->
+            <li class="timeline-item right">
+                <div class="timeline-dot"></div>
+                <div class="timeline-year">2018</div>
+                <div class="timeline-card">
+                    <h5>İl Şampiyonluğu Tekrar</h5>
+                    <p>Yalova İl Amatör Ligi'nde yeniden şampiyonluk yaşandı; kupa
+                       köye büyük bir coşkuyla taşındı.</p>
+                </div>
+            </li>
+
+        </ul>
+    </div>
+</section>
+
+<!-- ═══════════════════════════════════════════════════════════════
+     #haberler  –  JSON'dan kart grid
+════════════════════════════════════════════════════════════════ -->
+<section id="haberler">
+    <div class="container">
+        <h2 class="section-title">Haberler</h2>
+        <div class="row g-4">
+            @foreach (var haber in Model.Haberler)
+            {
+                <div class="col-lg-4 col-md-6">
+                    <div class="news-card card h-100">
+                        <img src="@haber.Gorsel" alt="@haber.Baslik"
+                             onerror="this.src='https://placehold.co/400x250/1565C0/FFFFFF?text=Akkoy+Spor'" />
+                        <div class="card-body d-flex flex-column">
+                            <div class="news-date">
+                                <i class="fa fa-calendar me-1"></i>
+                                @DateTime.Parse(haber.Tarih).ToString("dd MMMM yyyy",
+                                    new System.Globalization.CultureInfo("tr-TR"))
+                            </div>
+                            <h5 class="card-title fw-bold">@haber.Baslik</h5>
+                            <p class="card-text text-muted flex-grow-1">@haber.Ozet</p>
+                            <a href="#" class="btn btn-outline-primary btn-sm mt-3 align-self-start">
+                                Devamı <i class="fa fa-arrow-right ms-1"></i>
+                            </a>
+                        </div>
+                    </div>
+                </div>
+            }
+        </div>
+    </div>
+</section>
+
+<!-- ═══════════════════════════════════════════════════════════════
+     #basarilar  –  JSON'dan icon + liste
+════════════════════════════════════════════════════════════════ -->
+<section id="basarilar">
+    <div class="container">
+        <h2 class="section-title">Başarılarımız</h2>
+        <div class="row g-4 justify-content-center">
+            @foreach (var basari in Model.Basarilar)
+            {
+                <div class="col-lg-6">
+                    <div class="achievement-item">
+                        <div class="achievement-icon">
+                            <i class="fa @basari.Icon"></i>
+                        </div>
+                        <div>
+                            <div class="achievement-year">@basari.Yil</div>
+                            <div class="achievement-title">@basari.Baslik</div>
+                            <div class="achievement-desc">@basari.Aciklama</div>
+                        </div>
+                    </div>
+                </div>
+            }
+        </div>
+    </div>
+</section>
+
+<!-- ═══════════════════════════════════════════════════════════════
+     #galeri  –  Album kartları + GLightbox
+════════════════════════════════════════════════════════════════ -->
+<section id="galeri">
+    <div class="container">
+        <h2 class="section-title">Galeri</h2>
+
+        <div class="row g-4">
+            @{ int albumIndex = 0; }
+            @foreach (var album in Model.Galeri)
+            {
+                if (!album.Fotograflar.Any()) { continue; }
+                albumIndex++;
+                var galleryGroup = "album-" + albumIndex;
+                var ilkFoto = album.Fotograflar.First();
+
+                <div class="col-lg-4 col-md-6">
+                    <!-- Kapak kartı – sadece ilk fotoya bağlı, tüm gruba açılır -->
+                    <a class="glightbox album-card d-block"
+                       href="@ilkFoto.Dosya"
+                       data-gallery="@galleryGroup"
+                       data-description="@ilkFoto.Aciklama"
+                       data-title="@album.AlbumAdi"
+                       onerror="this.src='https://placehold.co/600x400/2471A3/FFFFFF?text=Album'">
+                        <img src="@album.Kapak" alt="@album.AlbumAdi"
+                             onerror="this.src='https://placehold.co/600x400/2471A3/FFFFFF?text=Album'" />
+                        <div class="album-overlay">
+                            <div class="album-name">
+                                <i class="fa fa-images me-2"></i>@album.AlbumAdi
+                                <small class="d-block mt-1 opacity-75">
+                                    <i class="fa fa-camera me-1"></i>@album.Fotograflar.Count fotoğraf
+                                </small>
+                            </div>
+                        </div>
+                    </a>
+
+                    <!-- Gizli linkler: diğer fotoğraflar aynı galeri grubunda -->
+                    @for (int i = 1; i < album.Fotograflar.Count; i++)
+                    {
+                        <a class="glightbox d-none"
+                           href="@album.Fotograflar[i].Dosya"
+                           data-gallery="@galleryGroup"
+                           data-description="@album.Fotograflar[i].Aciklama"
+                           data-title="@album.AlbumAdi">
+                        </a>
+                    }
+                </div>
+            }
+        </div>
+
+    </div>
+</section>

@@ -1,0 +1,46 @@
+[
+  {
+    "albumAdi": "2024 Sezonu",
+    "kapak": "https://placehold.co/600x400/1565C0/FFFFFF?text=2024+Sezonu",
+    "fotograflar": [
+      {
+        "dosya": "https://placehold.co/800x600/1565C0/FFFFFF?text=Mac+Oncesi+Toplanti",
+        "aciklama": "Maç öncesi takım toplantısı"
+      },
+      {
+        "dosya": "https://placehold.co/800x600/0D47A1/FFFFFF?text=Kupa+Toreni",
+        "aciklama": "Kupa töreni"
+      },
+      {
+        "dosya": "https://placehold.co/800x600/1E3A5F/FFFFFF?text=Takim+Fotografi",
+        "aciklama": "2024 sezonu takım fotoğrafı"
+      }
+    ]
+  },
+  {
+    "albumAdi": "Anılar",
+    "kapak": "/images/gallery/album-anilar/foto1.jpeg",
+    "fotograflar": [
+      {
+        "dosya": "/images/gallery/album-anilar/foto1.jpeg",
+        "aciklama": "Kuruluş yılları – İlk takım kadrosu"
+      },
+      {
+        "dosya": "/images/gallery/album-anilar/foto2.jpeg",
+        "aciklama": "2000'li yıllar – Takım fotoğrafı"
+      },
+      {
+        "dosya": "/images/gallery/album-anilar/foto3.jpeg",
+        "aciklama": "Kupa töreni – Şampiyonluk gururu"
+      },
+      {
+        "dosya": "/images/gallery/album-anilar/foto4.jpeg",
+        "aciklama": "Maç öncesi – Sahaya çıkış"
+      },
+      {
+        "dosya": "/images/gallery/album-anilar/foto5.jpeg",
+        "aciklama": "Veteranlar buluşması – Akkoy Spor ailesi"
+      }
+    ]
+  }
+]

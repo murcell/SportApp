@@ -1,0 +1,23 @@
+[
+  {
+    "id": 1,
+    "baslik": "Sezon Açılışı Yapıldı",
+    "tarih": "2024-09-01",
+    "ozet": "Takımımız yeni sezona coşkulu bir törenle merhaba dedi. Yönetim kurulu, teknik heyet ve taraftarların katılımıyla gerçekleşen açılış töreni büyük bir heyecanla geçti.",
+    "gorsel": "https://placehold.co/400x250/1565C0/FFFFFF?text=Sezon+Acilisi"
+  },
+  {
+    "id": 2,
+    "baslik": "Şampiyonluk Kupası Alındı",
+    "tarih": "2024-06-15",
+    "ozet": "Zorlu maçın ardından Muğla İl Amatör Ligi şampiyonluk kupası Akkoy'a getirildi. Taraftarlar kupayı büyük sevinçle karşıladı.",
+    "gorsel": "https://placehold.co/400x250/0D47A1/FFFFFF?text=Sampiyonluk"
+  },
+  {
+    "id": 3,
+    "baslik": "Genç Yıldızlar Sahne Aldı",
+    "tarih": "2024-04-20",
+    "ozet": "Altyapı takımımızın yetiştirdiği genç sporcular, bölge turnuvasında büyük beğeni topladı. U17 takımımız finale yükseldi.",
+    "gorsel": "https://placehold.co/400x250/1E3A5F/FFFFFF?text=Genc+Yildizlar"
+  }
+]

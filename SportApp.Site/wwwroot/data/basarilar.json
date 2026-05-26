@@ -1,0 +1,26 @@
+[
+  {
+    "yil": "2018",
+    "baslik": "İl Şampiyonluğu",
+    "aciklama": "Yalova İl Amatör Ligi Şampiyonluğu",
+    "icon": "fa-trophy"
+  },
+  {
+    "yil": "2015",
+    "baslik": "Bölge İkinciliği",
+    "aciklama": "Marmara Bölgesi Amatör Futbol Turnuvası 2. Liği",
+    "icon": "fa-medal"
+  },
+  {
+    "yil": "2010",
+    "baslik": "Fair Play Ödülü",
+    "aciklama": "Yalova İl Futbol Federasyonu Fair Play Ödülü",
+    "icon": "fa-handshake"
+  },
+  {
+    "yil": "1975",
+    "baslik": "İlk İl Şampiyonluğu",
+    "aciklama": "Kulübün ilk büyük başarısı: Yalova İl Ligi Şampiyonluğu",
+    "icon": "fa-star"
+  }
+]
