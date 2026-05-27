@@ -1,19 +1,15 @@
 [
   {
-    "albumAdi": "2024 Sezonu",
-    "kapak": "https://placehold.co/600x400/1565C0/FFFFFF?text=2024+Sezonu",
+    "albumAdi": "Altyapı",
+    "kapak": "/images/gallery/album-altyapi/foto2.jpeg",
     "fotograflar": [
       {
-        "dosya": "https://placehold.co/800x600/1565C0/FFFFFF?text=Mac+Oncesi+Toplanti",
-        "aciklama": "Maç öncesi takım toplantısı"
+        "dosya": "/images/gallery/album-altyapi/foto2.jpeg",
+        "aciklama": "Altyapı takımı"
       },
       {
-        "dosya": "https://placehold.co/800x600/0D47A1/FFFFFF?text=Kupa+Toreni",
-        "aciklama": "Kupa töreni"
-      },
-      {
-        "dosya": "https://placehold.co/800x600/1E3A5F/FFFFFF?text=Takim+Fotografi",
-        "aciklama": "2024 sezonu takım fotoğrafı"
+        "dosya": "/images/gallery/album-altyapi/foto3.jpeg",
+        "aciklama": "Altyapı takımı"
       }
     ]
   },

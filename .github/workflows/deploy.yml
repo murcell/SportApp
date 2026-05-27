@@ -1,0 +1,39 @@
+name: Deploy to AWS ECS
+
+on:
+  push:
+    branches:
+      - master
+
+jobs:
+  deploy:
+    runs-on: ubuntu-latest
+
+    steps:
+      - name: Kodu indir
+        uses: actions/checkout@v3
+
+      - name: AWS kimlik doğrulama
+        uses: aws-actions/configure-aws-credentials@v2
+        with:
+          aws-access-key-id: ${{ secrets.AWS_ACCESS_KEY_ID }}
+          aws-secret-access-key: ${{ secrets.AWS_SECRET_ACCESS_KEY }}
+          aws-region: ${{ secrets.AWS_REGION }}
+
+      - name: ECR'e login ol
+        id: login-ecr
+        uses: aws-actions/amazon-ecr-login@v1
+
+      - name: Docker image oluştur ve push et
+        run: |
+          docker build -t akkoyspor-web ./SportApp.Site
+          docker tag akkoyspor-web:latest 654654513222.dkr.ecr.eu-central-1.amazonaws.com/akkoyspor-web:latest
+          docker push 654654513222.dkr.ecr.eu-central-1.amazonaws.com/akkoyspor-web:latest
+
+      - name: ECS servisini güncelle
+        run: |
+          aws ecs update-service \
+            --cluster default \
+            --service akkoyspor-web \
+            --force-new-deployment \
+            --region eu-central-1
